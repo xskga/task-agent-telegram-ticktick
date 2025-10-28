@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "ticktick": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@alexarevalo.ai/mcp-server-ticktick"
+      ],
+      "env": {
+        "TICKTICK_CLIENT_ID": "${TICKTICK_CLIENT_ID}",
+        "TICKTICK_CLIENT_SECRET": "${TICKTICK_CLIENT_SECRET}",
+        "TICKTICK_ACCESS_TOKEN": "${TICKTICK_ACCESS_TOKEN}"
+      }
+    }
+  }
+}

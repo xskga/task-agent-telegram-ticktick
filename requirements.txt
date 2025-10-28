@@ -1,0 +1,17 @@
+# Core dependencies
+claude-agent-sdk>=0.1.0
+python-dotenv>=1.0.0
+anyio>=4.0.0
+
+# Telegram Bot API
+python-telegram-bot>=20.0
+
+# OpenAI API (for Whisper transcription)
+openai>=1.0.0
+
+# Type hints (optional but recommended)
+typing-extensions>=4.8.0
+
+# Future: Testing
+# pytest>=7.4.0
+# pytest-asyncio>=0.21.0
